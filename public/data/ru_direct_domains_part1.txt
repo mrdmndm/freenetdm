@@ -1,5 +1,5 @@
 # KeeneticOS Domain Name Rules - RU Direct Part 1/1
-# Updated: 2026-12-01 04:48 UTC
+# Updated: 2026-12-15 04:25 UTC
 
 3ebra.net
 adygtelecom.com
@@ -12,6 +12,9 @@ cnt.ru
 corp.express
 credistory.ru
 dom.ru
+edna.id
+edna.io
+edna.ru
 efin.ru
 express.ms
 finuslugi.ru
@@ -62,6 +65,7 @@ t1.cloud
 tattelecom.ru
 taxsee.com
 tips.tips
+tiwi.pro
 vigo.tech
 vimu.tv
 vladlink.ru

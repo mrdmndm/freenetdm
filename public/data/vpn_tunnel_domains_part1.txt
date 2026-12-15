@@ -1,5 +1,5 @@
 # KeeneticOS Domain Name Rules - VPN Tunnel Part 1/1
-# Updated: 2026-12-01 04:48 UTC
+# Updated: 2026-12-15 04:25 UTC
 
 cdninstagram.com
 chatgpt.com

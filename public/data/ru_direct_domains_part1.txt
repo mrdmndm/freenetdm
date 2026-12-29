@@ -1,12 +1,14 @@
 # KeeneticOS Domain Name Rules - RU Direct Part 1/1
-# Updated: 2026-12-15 04:25 UTC
+# Updated: 2026-12-29 04:54 UTC
 
+1440.space
 3ebra.net
 adygtelecom.com
 amt-insurance.com
 apptrackpets.com
 banki.ru
 beeline.ru
+bonuscake.ru
 chat2desk.com
 cnt.ru
 corp.express
@@ -16,6 +18,7 @@ edna.id
 edna.io
 edna.ru
 efin.ru
+eventtrace.ru
 express.ms
 finuslugi.ru
 flomni.com
@@ -24,6 +27,7 @@ gazfond-pn.ru
 goodline.info
 goodline.ru
 hostland.ru
+imob.is
 is74.ru
 letai.ru
 lexgarant.com
@@ -69,6 +73,7 @@ tiwi.pro
 vigo.tech
 vimu.tv
 vladlink.ru
+wavesend.ru
 xlnk.ms
 yourgood.app
 zapishu.me
